@@ -1,0 +1,21 @@
+{
+  "buttons": [
+    { "button": 3, "action": { "type": "none" } },
+    { "button": 4, "action": { "type": "none" } },
+    { "button": 2, "action": { "type": "ring" } }
+  ],
+  "keys": [],
+  "clipboard": { "maxItems": 100, "pasteOnSelect": true },
+  "ring": [
+    { "name": "Slot 1", "icon": "circle.dashed", "action": { "type": "none" } },
+    { "name": "Slot 2", "icon": "circle.dashed", "action": { "type": "none" } },
+    { "name": "Slot 3", "icon": "circle.dashed", "action": { "type": "none" } },
+    { "name": "Slot 4", "icon": "circle.dashed", "action": { "type": "none" } },
+    { "name": "Slot 5", "icon": "circle.dashed", "action": { "type": "none" } },
+    { "name": "Slot 6", "icon": "circle.dashed", "action": { "type": "none" } },
+    { "name": "Slot 7", "icon": "circle.dashed", "action": { "type": "none" } },
+    { "name": "Slot 8", "icon": "circle.dashed", "action": { "type": "none" } }
+  ],
+  "showLabels": true,
+  "ai": "chatgpt"
+}

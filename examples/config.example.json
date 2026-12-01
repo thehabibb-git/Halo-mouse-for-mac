@@ -1,0 +1,23 @@
+{
+  "buttons": [
+    { "button": 3, "action": { "type": "hotkey", "value": "cmd+c" } },
+    { "button": 4, "action": { "type": "hotkey", "value": "cmd+v" } },
+    { "button": 2, "action": { "type": "ring" } }
+  ],
+  "keys": [
+    { "hotkey": "ctrl+cmd+v", "action": { "type": "clipboard" } }
+  ],
+  "clipboard": { "maxItems": 150, "pasteOnSelect": true },
+  "ring": [
+    { "name": "Play / Pause", "icon": "playpause", "action": { "type": "media", "value": "play" } },
+    { "name": "Next Track", "icon": "forward.end", "action": { "type": "media", "value": "next" } },
+    { "name": "Screenshot", "icon": "camera.viewfinder", "action": { "type": "hotkey", "value": "ctrl+cmd+shift+4" } },
+    { "name": "Summarise", "icon": "list.bullet.rectangle", "action": { "type": "ask", "value": "Summarise this in a few short bullet points:" } },
+    { "name": "Clipboard History", "icon": "list.clipboard", "action": { "type": "clipboard" } },
+    { "name": "Team Wiki", "icon": "globe", "action": { "type": "url", "value": "https://wiki.northwind.example" } },
+    { "name": "Lock Screen", "icon": "lock.display", "action": { "type": "hotkey", "value": "ctrl+cmd+q" } },
+    { "name": "Notes", "action": { "type": "open", "value": "Notes" } }
+  ],
+  "showLabels": true,
+  "ai": "claude"
+}

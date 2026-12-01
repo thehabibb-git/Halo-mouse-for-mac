@@ -1,0 +1,20 @@
+# Build output
+build/
+*.app
+*.dSYM/
+.build/
+
+# macOS
+.DS_Store
+
+# Signing material and secrets (never commit these)
+*.p12
+*.pem
+*.cer
+*.key
+.env
+*.local.json
+
+# Your own settings and previews
+/config.json
+snapshots/
